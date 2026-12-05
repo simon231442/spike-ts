@@ -1,0 +1,14 @@
+{
+	"scripts": {
+		"build": "tsc",
+		"start": "node dist/main.js"
+	},
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"typescript": "^7.0.2"
+	},
+	"private": true,
+	"type": "module",
+	"name": "spike-ts",
+	"version": "1.0.0"
+}

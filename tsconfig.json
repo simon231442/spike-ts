@@ -1,0 +1,14 @@
+{
+	"compilerOptions": {
+		"rootDir": "src",
+		"outDir": "dist",
+		"target": "ES2024",
+		"module": "nodenext",
+		"strict": true,
+		"sourceMap": true,
+		"types": ["node"],
+		"noEmitOnError": true
+	},
+	"include": ["src"]
+}
+
